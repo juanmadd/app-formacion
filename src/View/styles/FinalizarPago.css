@@ -1,0 +1,123 @@
+
+.principalPagoEx{
+    min-height: calc(100vh - 100px); 
+    padding-top: 60px; 
+    background: var(--bg-home);
+}
+
+.mensajeCargando {
+  max-width: 700px;
+  margin: 4rem auto;
+  padding: 1rem 1.5rem;
+  background: #f0f4f8;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #555;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.mensajeError {
+  height: auto;
+  max-width: 700px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #ffe3e3;
+  border: 1px solid #ffa8a8;
+  color: #000;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.mensajeError h2 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  color: #d6336c;
+}
+
+.mensajeError p {
+  margin-bottom: 1.5rem;
+  color: #874c4c;
+  font-size: 1rem;
+}
+
+.successLink {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background: var(--botonAzul);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.successLink:hover {
+  background: var(--botonAzulHover);
+  transform: scale(1.02);
+}
+
+.successLink:active {
+  background: var(--botonAzulHover);;
+  transform: scale(0.98);
+}
+
+.pagoOK {
+  height: auto;
+  max-width: 700px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #e6fcf5;
+  color: #000;
+  border: 1px solid #63e6be;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.pagoOK h2 {
+  font-size: 1.75rem;
+  color: #2b8a3e;
+  margin-bottom: 1rem;
+}
+
+.listaDescargas {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+  text-align: left;
+}
+
+.listaDescargas li {
+  margin-bottom: 0.75rem;
+}
+
+.enlaceDescargar {
+  color: #2196f3;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.enlaceDescargar:hover {
+  color: #1976d2;
+  text-decoration: none;
+}
+
+.enlaceClase {
+  color: #2196f3;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.enlaceClase:hover {
+  color: #1976d2;
+  text-decoration: none;
+}
+
+.enlaceSesion.deshabilitado {
+    pointer-events: none;
+    color: gray;
+    text-decoration: none;
+}

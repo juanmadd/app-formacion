@@ -1,0 +1,192 @@
+.principalAdmin{
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    align-items: center;
+    gap: 15px;
+    min-height: calc(100vh - 100px); 
+    background: var(--bg-home);
+}
+
+.principalAdmin h1{
+  /*font-size: 2em;*/
+  color: var(--text-principal);
+  align-self: center;
+}
+
+
+.containerAdmin{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+}
+
+
+.gridContainerAdmin{
+  width: 1425px; 
+  height: "auto";
+}
+
+
+.botonTablaAdmin{
+  margin-top: 10px;
+  padding: 8px 8px;
+  background-color: var(--botonAzul);
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-weight: 550;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  
+}
+
+.botonTablaAdmin:hover{
+  background-color: var(--botonAzulHover);
+  
+}
+
+
+.botonTabla1A{
+  margin-top: 10px;
+  padding: 8px 8px;
+  background-color: #28a745;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-weight: 550;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  
+}
+
+.botonTabla1A:hover{
+  background-color: #218838;
+  
+}
+
+.botonTabla2A{
+  margin-top: 10px;
+  padding: 8px 8px;
+  background-color: #9b6b00;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-weight: 550;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  
+}
+
+.botonTabla2A:hover{
+  background-color: #895f00;
+}
+
+.botonTabla3A{
+  margin-top: 10px;
+  padding: 8px 8px;
+  background-color: #dc3545;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-weight: 550;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  
+}
+
+.botonTabla3A:hover{
+  background-color: #c82333;
+}
+
+.valoracionAdmin {
+  display: flex;     
+  align-items: center;    
+  justify-content: center; 
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.valoracionAdmin span{
+  font-size: 1.2em;
+  color: #f67034;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+
+.valoracionAdmin svg{
+  color: #f67034;
+  font-size: 1.3em;
+  margin-right: 0 2px;
+}
+
+.noMostrar{
+  color: var(--text-principal);
+  align-self: center;
+  max-width: auto;
+  height: 200px;
+}
+
+.MuiDialogContent-root {
+  padding: 16px !important;
+}
+
+.MuiDivider-root {
+  margin: 16px 0;
+}
+
+.cabeceraModalAdmin{
+  display: flex;
+}
+
+.imagenModalAdmin{
+  width: 80px;
+  height: 80px;
+  border-radius: 1;
+  margin-right: 2rem;
+}
+
+.listaFicherosAdmin, .listaSesionAdmin{
+  list-style: none;
+  padding-left: 0;
+}
+
+
+.listaFicherosAdmin li, .listaSesionAdmin li{
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.listaFicheros_dirAdmin > div{
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+.listaFicheros_subAdmin{
+  list-style: disc;
+  margin-left: 24px;
+  margin-top: 4px;
+}
+
+.listaSesionAdmin li{
+  padding-left: 4px;
+}
+
+.modalValoracionAdmin{
+  color: #f67034;
+  font-size: 1.3em;
+  vertical-align: middle;
+}
+
+.modalVerResennas{
+    display: flex;
+    justify-content: center;
+}
+
+.modalVerResennas :global(.card){
+    width: 80vw !important;
+    max-width: 800px !important;
+    margin: 0 auto;
+}

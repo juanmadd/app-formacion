@@ -1,0 +1,107 @@
+.login{
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-home);
+    padding-top: 60px;
+    padding-bottom: 60px;
+    align-items: center;
+}
+
+.wrapperLogin {
+    width: 420px;
+    background: transparent;
+    border: 2px solid var(--border-color);
+    color: var(--text-principal);
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+.wrapperLogin h1 {
+    font-size: 36px;
+    text-align: center;
+}
+
+.wrapperLogin .input-boxL{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.input-boxL input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    outline: none;
+    border: 2px solid var(--border-color);
+    border-radius: 40px;
+    font-size: 16px;
+    color: var(--text-principal);;
+    padding: 20px 45px 20px 20px;
+}
+
+.input-boxL input::placeholder{
+    color: var(--text-principal);;
+}
+
+.input-boxL .icon{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+}
+
+.input-boxL input[type="password"]::-ms-reveal {
+  filter: var(--icono-date);
+}
+
+.wrapperLogin .forgotPassL{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: -15px 0 15px;
+}
+
+.forgotPassL a{
+    color: var(--text-principal);;
+    text-decoration: none;
+}
+
+.forgotPassL a:hover{
+    text-decoration: underline;
+}
+
+.wrapperLogin button{
+    width: 100%;
+    height: 45px;
+    background: var(--botonHome);;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    font-size: 16px;
+    color: var(--textButtonHome);
+    font-weight: 700;
+}
+
+.wrapperLogin button:hover{
+    background-color: var(--botonHover);
+}
+
+.wrapperLogin .register-linkL{
+    font-size: 14.5px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+
+.register-linkL p a {
+    color: var(--text-principal);;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-linkL p a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,178 @@
+:root {
+  /* Valores por defecto (modo oscuro) */
+  --bg-home: linear-gradient(180deg, #1a1826, #413b5e);
+  --text-home: #f1f1f1;
+
+  --bg-carrusel: linear-gradient(180deg, #413b5e, #433e5e);
+  --bg-carrusel2: linear-gradient(180deg, #433e5e, rgb(80, 76, 103));
+
+  --bg-principal: linear-gradient(180deg, #1a1826, #413b5e);
+  --text-principal: #f1f1f1;
+
+  --icono-date: invert(1);
+
+  --callToAction-bg: #508094;
+  --callToAction-text: #f1f1f1;
+
+  --botonHome: #fff;
+  --botonHover: #fafafa;
+
+  --textButtonHome: black;
+
+  --carruselColor: #000;
+  --carruselbg: #f1f1f1;
+  --carruselAfterBef: black;
+
+  --h3Contenido: #9e9c9c;
+
+  --carruselBgHover: #e0e0e0;
+
+  --bullet-bg: white;
+  --bullet-active: rgb(255, 162, 0);
+
+  --card-color: rgb(231, 231, 231);
+
+  --color-nav: #4a4564;
+  --color-iconos-nav: #f1f1f1;
+  --color-letras-nav: #f1f1f1;
+  --color-menu-nav: #4a4564;
+  --navOpen: #4a4564;
+
+  --color-selectIcons: hsl(0, 0%, 80%);
+  --color-opcionseleccionada: hsl(0, 0%, 90%);
+
+  --border-color: rgba(255, 255,255, .2);
+
+  --botonActive: #007bff;
+
+  --botonAzul: #007bff;
+  --botonAzulHover: #0056b3;
+
+  --enlace: rgb(175, 175, 179);
+
+}
+
+.dark-mode {
+  /* Valores para modo oscuro */
+  --bg-home: linear-gradient(180deg, #1a1826, #413b5e);
+  --text-home: #f1f1f1;
+
+  --bg-carrusel: linear-gradient(180deg, #413b5e, #433e5e);
+  --bg-carrusel2: linear-gradient(180deg, #433e5e, rgb(80, 76, 103));
+
+  --bg-principal: linear-gradient(180deg, #1a1826, #413b5e);
+  --text-principal: #f1f1f1;
+
+  --icono-date: invert(1);
+
+  --callToAction-bg: #508094;
+  --callToAction-text: #f1f1f1;
+
+  --botonHome: #fff;
+  --botonHover: #fafafa;
+
+  --textButtonHome: black;
+
+  --carruselColor: #000;
+  --carruselbg: #f1f1f1;
+  --carruselAfterBef: black;
+
+  --h3Contenido: #9e9c9c;
+
+  --carruselBgHover: #e0e0e0;
+
+  --bullet-bg: white;
+  --bullet-active: rgb(255, 162, 0);
+
+  --card-color: rgb(231, 231, 231);
+
+  --color-nav: #4a4564;
+  --color-iconos-nav: #f1f1f1;
+  --color-letras-nav: #f1f1f1;
+  --color-menu-nav: #4a4564;
+  --navOpen: #4a4564;
+
+  --color-selectIcons: hsl(0, 0%, 80%);
+  --color-opcionseleccionada: hsl(0, 0%, 90%);
+
+  --border-color: rgba(255, 255,255, .2);
+
+  --botonActive: #007bff;
+
+  --botonAzul: #007bff;
+  --botonAzulHover: #0056b3;
+
+  --enlace: rgb(175, 175, 179);
+}
+
+
+.light-mode {
+  /* Valores de modo claro */
+  --bg-home: linear-gradient(180deg, #e3f2fd  , #f3f9fe);
+  --text-home: black;
+
+  --bg-carrusel: linear-gradient(180deg, #f3f9fe 0%, #f5f5f5  100%);
+  --bg-carrusel2: linear-gradient(180deg, #f5f5f5  0%, #ffffff 100%);
+
+  --bg-principal: linear-gradient(180deg, #e3f2fd  , #f3f9fe);
+
+  --text-principal: black;
+
+  --icono-date: invert(0);
+
+  --callToAction-bg: #81d4fa;
+  --callToAction-text: #ffffff;
+
+  --botonHome: #1565c0 ; 
+  --botonHover: #1976d2;
+  --textButtonHome: #ffffff;
+
+  --botonActive: #1565c0;
+
+  --botonAzul: #1565c0;
+  --botonAzulHover: #0d47a1;
+
+  --carruselColor: #555555;
+  --carruselbg: #e3f2fd;
+  --carruselAfterBef: #2a2a2a;
+
+  --carruselBgHover: #dcedf9;
+
+  --bullet-bg: #777777;
+  --bullet-active: #ff8c42;
+
+  --h3Contenido: #3e3e3e;
+
+  --card-color: white;
+
+  --color-nav: #f8fbff;
+  --color-iconos-nav: black;
+  --color-letras-nav: black;
+  --color-menu-nav: #f8fbff;
+
+  --color-selectIcons: rgba(0, 0, 0, 0.321);
+  --color-opcionseleccionada: #1565c0;
+
+  --navOpen: #c2e0f7;
+
+  --border-color: rgba(0, 0, 0, 0.321);
+
+  --enlace: #1976d2;
+}
+
+
+body {
+  background-color: var(--bg-principal);
+  color: var(--text-principal);
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}

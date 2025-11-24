@@ -1,0 +1,201 @@
+.principal{
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-home);
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.contenido{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.titulo{
+  /*font-size: 2.5em;*/
+  color: var(--text-principal);
+  align-self: center;
+}
+
+.filtros{
+    margin-top: 55px;
+    padding-left: 10px;
+    padding-right: 10px;
+    flex: 0 0 25%;
+    box-sizing: border-box;
+    color: var(--text-principal);
+    box-shadow: 0px 4px 8px rgba(254, 254, 254, 0.1);
+    display: flex;
+    flex-direction: column;
+    height: 900px;
+}
+.filtros h2{
+    align-self: center;
+}
+
+
+.filtros input[type=number]{
+    height: 25px;
+    width: 100px;
+}
+
+.contenedorPrincipal{
+    flex: 0 0 75%;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.searchIcon{
+    color: #413b5e;
+  }
+
+  .inputWrapper {
+    background-color: white;
+    width: 100%;
+    border-radius: 7px;
+    height: 20px;
+    margin-right: 20px;
+    box-shadow: 0px 0px 8px #ddd;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .filtrosContent{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px;
+  }
+
+  .filtrosContent h3{
+    align-self: flex-start;
+  }
+
+  .precioRow{
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 8px;
+  }
+
+  .precioRow label{
+    align-self: center;
+  }
+
+
+  .item{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .item input[type="radio"] {
+    margin: 0; 
+    position: relative;
+    top: 27px;
+    right: -40px;
+  }
+
+  .item input[type="checkbox"] {
+    margin: 0; 
+    position: relative;
+    top: -25px;
+    right: -40px;
+  }
+
+  .ordenacion{
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+    margin-right: 32px;
+    color: #f3f3f3;
+  }
+
+  .ordenacion button {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .ordenacion button:hover{
+    background-color: #f5f5f5;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+  }
+
+  .ordenacion button:focus{
+    outline: none;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.3);
+  }
+
+  .ordenacion button.active {
+    background-color: var(--botonActive);
+    color: white;
+  }
+
+  .ContenedorTag {
+    position: relative;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    padding: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    background: #fff;
+    min-height: 50px;
+    overflow-y: scroll;
+    scrollbar-width: none;        
+    -ms-overflow-style: none;  
+  }
+
+  .contenedorTags::-webkit-scrollbar {
+    display: none;                
+  }
+
+  .ContenedorTag .tag{
+    padding: 5px 8px;
+    max-height: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 15px;
+    background: #007bff;
+    color: #fff;
+    box-shadow: 0px 5px 10px -2px rgba(109, 170, 230, 0.5);
+  }
+
+  .ContenedorTag .tag .icono{
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  .ContenedorTag .tag .nombre{
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100px;
+  }
+
+  @media (max-width: 768px) {
+    .contenido {
+      flex-direction: column;
+    }
+    .filtros, .contenedorPrincipal {
+      flex: 0 0 100%;
+      margin: 0 auto;
+    }
+    .filtros {
+      min-height: auto;
+    }
+    .filtros input[type=number] {
+      width: 100%;
+    }
+  }
+

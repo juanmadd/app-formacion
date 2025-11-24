@@ -1,0 +1,221 @@
+.principalCont{
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-home);
+    padding-top: 60px;
+    padding-bottom: 60px;
+    align-items: center;
+}
+
+.formularioContenido > div:not(.radio-grupo):not(.input-box-fileCont):not(.campo-enlinea) {
+  margin-bottom: 20px;
+}
+.formularioContenido h1 {
+  align-self: center;
+}
+.wrapperCont {
+    width: 700px;
+    background: transparent;
+    border: 2px solid var(--border-color);
+    color: var(--text-principal);
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+.wrapperCont h1 {
+    font-size: 36px;
+    text-align: center;
+}
+
+.wrapperCont > div {
+    margin-bottom: 1.25rem;
+}
+
+.wrapperCont label{
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.radio-grupo{
+  margin-bottom: 20px;
+  margin-top: 10px;
+  display: flex;
+  width: 100%;
+  align-items: center; 
+  justify-content: center;
+  gap: 2rem;            
+  margin-bottom: 1rem;  
+}
+
+.wrapperCont .radio-grupo label {
+  display: flex;
+  align-items: center;  
+  gap: 0.5rem;          
+  cursor: pointer;
+}
+
+.wrapperCont .radio-grupo input[type="radio"] {
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+}
+
+.wrapperCont input[type="text"],
+.wrapperCont input[type="date"],
+.wrapperCont input[type="datetime-local"],
+.wrapperCont input[type="url"],
+.wrapperCont textarea {
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: #f1f1f1;
+}
+
+.wrapperCont textarea{
+    min-height: 100px;
+    resize: vertical;
+}
+
+
+.input-box-fileCont {
+  position: relative; 
+  margin-bottom: 20px;
+  width: 100%;
+  height: 50px;                          
+  background-color: var(--botonHome);
+  outline: none;
+  border: 2px solid var(--border-color);
+  border-radius: 40px;
+  font-size: 16px;
+  color: var(--textButtonHome);
+  padding: 10px 45px 0px 20px;;
+  box-sizing: border-box;
+  cursor: pointer;
+
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: none; 
+}
+
+.input-box-fileCont .input_label_fileCont {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.input-box-file-selected {
+  background: var(--botonHome);
+  border: 2px solid var(--border-color);
+  color: var(--text-principal);
+}
+
+.error {
+  color: #c00;
+  margin-left: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.input-box-fileCont .icons {
+  position: absolute;
+  font-size: 1.5rem;
+  color: var(--textButtonHome);
+  top: 28%;
+  right: 5%;
+}
+
+.input-box-fileCont p {
+  margin: 0;
+  flex: 1;
+  word-break: break-all;
+}
+
+.input-box-fileCont button {
+  background: transparent;
+  border: none;
+  font-weight: bold;
+  color: #c00;
+  cursor: pointer;
+}
+
+.input_label_fileCont {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  color: 'black';
+}
+
+.input-box-fileCont input[type="hidden"] {
+  display: none;
+}
+
+.campo-enlinea{
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  margin-bottom: 20px;
+}
+
+.campo-enlinea label{
+  flex: 0 0 auto;
+  font-weight: 600;
+}
+
+.campo-enlinea input[type="number"] {
+  flex: 0 0 100px;  
+  padding: 0.3rem;
+  font-size: 0.9rem;
+  background-color: #fff;
+}
+
+.wrapperCont > div,
+.wrapperCont .input-box-fileCont,
+.wrapperCont .campo-enlinea {
+  margin-bottom: 1.25rem;
+}
+
+.checkboxParticular {
+  display: flex !important;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem; 
+}
+
+.checkboxParticular label,
+.checkboxParticular .checkboxLabel {
+  display: inline-block;
+  margin: 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.checkboxParticular input[type="checkbox"] {
+  margin: 0;
+  width: auto;
+  height: auto;
+}
+
+.botonSubmit {
+  margin-top: 50px;
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1.1rem;
+  background: var(--botonAzul);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.botonSubmit:hover {
+  background: var(--botonAzulHover);
+}
+

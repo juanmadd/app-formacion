@@ -1,0 +1,132 @@
+
+.principalPago{
+    background: var(--bg-home);
+}
+
+.ContenedorPago{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  min-height: calc(100vh - 100px);
+}
+
+.CardPago{
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    width: 100%;
+    max-width: 480px;
+    animation: fadeIn 0.4s ease-in-out;
+    color: #000;
+}
+
+.CardPago h2 {
+  text-align: center;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.pagoError {
+  color: #d9534f;
+  background: #f8d7da;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.pagoLista {
+  list-style: none;
+  margin-bottom: 1.5rem;
+}
+
+.pagoItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #ececec;
+  align-items: center;
+}
+
+.itemNombre {
+  font-size: 1rem;
+  color: #444;
+  width: 75%;
+}
+
+.itemDetalles {
+  font-size: 0.95rem;
+  color: #666;
+  width: 15%;
+}
+
+
+.pagoTotal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-top: 2px solid #ececec;
+  margin-bottom: 1.5rem;
+}
+
+.pagoTotal span {
+  font-size: 1.15rem;
+  color: #222;
+}
+
+.cantidadTotal {
+  font-weight: 600;
+  color: #1c7ed6;
+}
+
+.botonPago {
+  display: block;
+  width: 100%;
+  padding: 0.85rem 0;
+  background-color: var(--botonAzul);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.botonPago:disabled {
+  background-color: var(--botonAzul);
+  cursor: not-allowed;
+}
+
+.botonPago:not(:disabled):hover {
+  background-color: var(--botonAzulHover);
+  transform: scale(1.02);
+}
+
+.botonPago:not(:disabled):active {
+  background-color: var(--botonAzulHover);
+  transform: scale(0.98);
+}
+
+.pagoCancelar {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.Cancelarlink {
+  color: var(--botonAzul);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.Cancelarlink:hover {
+  color: var(--botonAzulHover);
+}

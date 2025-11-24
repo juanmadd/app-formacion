@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/static/css/main.c7a91e6c.css",
+    "main.js": "/static/js/main.5f465dfc.js",
+    "static/media/slide2.PNG": "/static/media/slide2.376ac60edf2d225058ff.PNG",
+    "static/media/slide1.PNG": "/static/media/slide1.f86b1ca01387a2abb315.PNG",
+    "static/media/LogoAppDarkMode.png": "/static/media/LogoAppDarkMode.c695ce077255826cabfd.png",
+    "static/media/LogoAppLightMode.png": "/static/media/LogoAppLightMode.36e5d4900c7ea1cdac28.png",
+    "index.html": "/index.html",
+    "main.c7a91e6c.css.map": "/static/css/main.c7a91e6c.css.map",
+    "main.5f465dfc.js.map": "/static/js/main.5f465dfc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c7a91e6c.css",
+    "static/js/main.5f465dfc.js"
+  ]
+}

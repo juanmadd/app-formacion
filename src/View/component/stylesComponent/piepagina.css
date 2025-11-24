@@ -1,0 +1,245 @@
+.section_padding{
+    padding: 4rem 4rem;
+}
+
+.footer{
+    background-color: #2d2d32;
+}
+
+.sb_footer{
+    display: flex;
+    flex-direction: column;
+}
+
+.sb_footer-links{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    text-align: left;
+    margin-bottom: 2rem;
+}
+
+.sb_footer-links_div{
+    width: 150px;
+    margin: 1rem;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    color:white;
+}
+
+a{
+    color: rgb(175,175,179);
+    text-decoration: none;
+}
+
+.socialmedia{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.metodosPago{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+
+
+.sb_footer-links_div h4{    
+    font-size: 14px;
+    line-height: 17px;
+    margin-bottom: 0.9rem;   
+}
+
+.sb_footer-links_div p{
+    font-size: 12px;
+    line-height: 15px;
+    margin: 0.5rem 0;
+    cursor: pointer;
+}
+
+.sb_footer-below{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 0.2rem;
+}
+
+.sb_footer-below-links{
+    display: flex;
+    flex-direction: row;
+}
+
+.sb_footer-below-links p{
+    font-size: 13px;
+    line-height: 15px;
+    margin-left: 2rem;
+    color: white;
+    font-weight: 600;
+}
+
+hr{
+    color: white !important;
+    width: 100%;
+}
+
+.sb_footer-copyright p{
+    font-size: 13px;
+    line-height: 15px;
+    color: white;
+    font-weight: 600;
+}
+
+@media screen and (max-width: 850px){
+    .sb_footer-heading h1{
+        font-size: 44px;
+        line-height: 50px;
+    }
+}
+
+@media screen and (max-width: 550px){
+    .sb_footer-heading h1{
+        font-size: 34px;
+        line-height: 42px;
+    }
+
+    .sb_footer-links div{
+        margin: 1rem 0;
+    }
+    .sb_footer-btn p{
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .sb_footer-below p{
+        flex-direction: column;
+        justify-content: left;
+    }
+    .sb_footer-below-links {
+        flex-direction: column;
+    }
+    .sb_footer-below-links p{
+        margin-left: 0rem;
+        margin-top: 1rem;
+    }
+}
+
+@media screen and (max-width: 400px){
+    .sb_footer-heading h1{
+        font-size: 27px;
+        line-height: 38px;
+    }
+}
+
+.principalEstatico{
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    align-items: left;
+    gap: 15px;
+    color: var(--text-principal);
+    background: var(--bg-home);
+    padding-left: 25px;
+    min-height: calc(100vh - 100px); 
+}
+
+.principalEstatico h1{
+  /*font-size: 2.7em;*/
+  color: var(--text-principal);
+  align-self: center;
+}
+
+
+.principalEstatico h2{
+  /*font-size: 2.5em;*/
+  color: var(--text-principal);
+  align-self: left;
+}
+
+
+.principalEstatico ul{
+    padding-left: 35px;
+}
+
+.principalEstatico p{
+    padding-left: 15px;
+}
+
+.containerEstatico {
+display: flex;
+flex-direction: column;
+align-items: center;
+height: 300px;
+text-align: center;
+justify-content: center;
+margin-bottom: -50px;
+}
+
+.containerEstatico p{
+flex: 1;
+display: flex;
+align-items: center;
+justify-content: center;
+margin: 0;
+width: 100%;
+color: var(--text-principal);
+}
+
+
+.rowEstatico{
+display: flex;
+justify-content: space-between;
+height: 100%;
+width: 100%;
+align-items: center;
+flex-direction: row;
+color: var(--text-principal);
+}
+
+.leftEst{
+flex: 1;
+justify-content: flex-start;
+height: 100%;
+width: 33%;
+text-align: center;
+border: 1px solid var(--text-principal);
+margin-right: 5px;
+color: var(--text-principal);
+
+}
+
+.rightEstatico{
+flex: 1;
+justify-content: flex-end;
+text-align: center;
+height: 100%;
+width: 33%;
+border: 1px solid var(--text-principal);
+margin-left: 5px;
+color: var(--text-principal);
+}
+
+.leftEst li{
+text-align: left;
+font-size: 14px;
+margin-left: 20px;
+color: var(--text-principal);
+}
+
+.rightEstatico li{
+text-align: left;
+font-size: 14px;
+margin-left: 20px;
+color: var(--text-principal);
+}
+
+
+.swal2-container {
+  z-index: 20000 !important;
+}

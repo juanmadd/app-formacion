@@ -1,0 +1,164 @@
+.principal{
+    display: flex;
+    padding: 2rem
+}
+
+.principal h1{
+  /*font-size: 2.5em;*/
+  color: var(--text-principal);
+}
+
+.informacionCompra {
+    display: flex;
+    max-width: auto;
+    margin: 0 auto;
+    padding: 1.5rem;
+    flex-direction: column;
+    gap: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    color: var(--text-principal);
+  }
+
+  .fechaPrecio{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .infoPrincipal {
+    flex: 2;
+    display: flex;
+    gap: 1rem;
+  }
+
+      
+  .infoPrincipal img {
+    width: 250px;
+    height: 300px;
+    border-radius: 8px;
+    margin-left: 15px;
+  }
+
+  .cabecera{
+    display: flex;
+    flex-direction: row;
+  }
+
+  .imagenCont{
+    height: 60px;
+    width: 60px;
+  }
+
+  .tituloLista{
+    width: 100%;
+    height: 60px;
+    margin-top: 10px;
+  }
+
+  .devolucion{
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .label{
+    margin-right: 0.5rem;
+  }
+
+  .value{
+    margin-right: 15px;
+  }
+
+  .label, .value{
+    display: inline;
+    vertical-align: middle;
+  }
+
+  .productoInfo{
+    width: auto;
+  }
+  
+  .listaProductos {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    gap: 0.5rem; 
+  }
+
+  .listaProductos ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: black;
+  }
+  
+
+  .listaProductos li {
+    max-width: auto;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+  }
+
+  .listaProductos img{
+    width: 50px;
+    height: 50px;
+    vertical-align: middle;
+    margin-right: 0.5rem;
+  }
+
+  .listaProductos span{
+    display: block;
+    margin-top: 0.5rem;
+    white-space: nowrap;
+  }
+  
+  .listaProductos h5 {
+    margin: 0.5rem 0 0.25rem;
+    font-weight: 600;
+  }
+
+  .listaProductos .enlace{
+    color: #223f96;
+  }
+  
+  .listaProductos .tutorInfo{
+    display: flex;
+    flex-direction: row;
+    gap: 10px
+  }
+
+  .botonesContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #ccc;
+    color: #fff;
+  }
+
+  .botonesContainer button {
+    margin-top: 1rem;
+    padding: 10px 10px;
+    background-color: var(--botonAzul);
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .botonesContainer button:hover {
+    background-color: var(--botonAzulHover);
+  }
+
+  
+ 

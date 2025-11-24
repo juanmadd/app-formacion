@@ -1,0 +1,149 @@
+.CartDropdown {
+  position: absolute;
+  top: 100%; 
+  right: 0px;
+  width: 380px;
+  height: auto;
+  background: white;
+  color: #000;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.vacio {
+  text-align: center;
+  margin: 0;
+  font-size: 18px;
+}
+
+.listaItems {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.itemInfo{
+  display: flex;
+  align-items: center;
+  flex: 1;
+  overflow: hidden;
+}
+
+.itemImagen{
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-right: 0.75rem;
+}
+
+.infoTexto {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.NombreItem{
+  font-size: 18px;
+  color: #000;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex-shrink: 1;
+  margin-right: 0.5rem;
+}
+
+.PrecioItem{
+  font-size: 17px;
+  color: #555;
+  flex-shrink: 0; 
+  white-space: nowrap;
+}
+
+.removeBoton {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #888;
+  margin-left: 8px;
+}
+
+.footer {
+  border-top: 1px solid #eee;
+  margin-top: 12px;
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.cantidadTotal{
+  display: flex;
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background-color: #f1f3f5;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #000;
+}
+
+.cantidadTotal strong{
+  font-size: 1.2rem;
+  color: #1c7ed6;
+  margin-left: 0.5rem;
+}
+
+.botonesFooter{
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 55px;
+}
+
+.tramitarBoton {
+  background: #6772e5;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.linkSinEstilos {
+  text-decoration: none;
+}
+
+.vaciarBoton{
+  background: #f03e3e;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.vaciarBoton:hover{
+  background: #c92a2a;
+}

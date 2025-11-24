@@ -1,0 +1,431 @@
+.navBar {
+    display: flex;
+    height: 50px;
+    width: 100%;
+    position: fixed;
+    justify-content: space-between; 
+    z-index: 1300; 
+}
+
+.navOpen {
+    display: flex;
+    position: fixed;
+    height: 100%;
+    width: 30%;
+    background-color: var(--navOpen);
+    flex-direction: column;
+    align-items: center;
+    z-index: 20000;
+  }
+  
+  .navLink {
+    display: flex;
+    font-size: 2em;
+    font-weight: 400;
+    color: var(--color-letras-nav);
+    padding-top: 90px;
+  }
+
+  .iconosNav {
+    display: flex; /* Activa flexbox en el contenedor de íconos */
+    color: var(--color-iconos-nav);
+    justify-content: flex-end;
+  }
+
+  .iconosNav a{
+    margin-right: 20px;
+    color: var(--color-iconos-nav);
+  }
+
+  .logo {
+    display: flex;
+    justify-content: center; 
+    margin: 0 auto;
+    font-weight: 600;
+  }
+
+  .logoLink {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;           
+    text-decoration: none;
+    color: var(--color-letras-nav);
+  }
+
+  .logoImg {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+  }
+
+  .iconosNav button{
+    display: flex; /* Activa flexbox en el contenedor de íconos */
+    color: var(--color-iconos-nav);
+    background-color: transparent;
+    border: none;
+    margin-right: 20px;
+    margin-top: 2.5px;
+    height: 30px;
+    width: 30px;
+    cursor: pointer;
+  }
+
+  .navLink:hover {
+    cursor: pointer;
+  }
+  
+  .border {
+    display: flex;
+    height: 1px;
+    animation-name: animacionborde;
+    animation-duration: 1s;
+    background-color: rgb(57, 145, 115);
+  } 
+  
+  @keyframes animacionborder {
+    0% {
+      height: 0px;
+    }
+    100% {
+      height: 1px;
+    }
+  }
+  
+  .logo {
+    display: flex;
+    color: #f1f1f1;
+    font-weight: 600;
+    margin: 0 auto;
+
+  }
+  
+  @media (min-width: 800px) {
+    .logo {
+      font-size: 1.5em;
+    }
+    .navBar {
+      align-content: center;
+      align-items: center;
+      justify-content: space-evenly;
+      height: 50px;
+    }
+    .linksContainer {
+      display: flex;
+      width: 50%;
+      flex-direction: column;
+      justify-content: space-evenly;
+      list-style: none;
+    }
+    .navLink {
+      font-weight: 400;
+      padding-top: 4px;
+      font-size: 1em;
+      transition: 0.5s;
+    }
+    .navLink:hover {
+      font-size: 1.5em;
+    }
+    .navOnScroll {
+      align-content: center;
+      align-items: center;
+      justify-content: space-evenly;
+      height: 50px;
+      background-color: var(--navOpen);
+      z-index: 20000;
+    }
+  }
+  
+  .navOnScroll {
+    display: flex;
+    height: 50px;
+    width: 100%;
+    position: fixed;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--navOpen);;
+    z-index: 1300; 
+  }
+  
+  .contactLink {
+    color: var(--color-letras-nav);
+    display: flex;
+    font-size: 1.5em;
+    font-weight: 400;
+    background-color: #508094;
+    border-radius: 4px;
+    padding: 3px;
+  }
+
+  .inputWrapper {
+    background-color: white;
+    width: 100%;
+    border-radius: 7px;
+    height: 20px;
+    margin-right: 20px;
+    padding-left: 10px;
+    margin-top: 4px;
+    box-shadow: 0px 0px 8px #ddd;
+    display: flex;
+    align-items: center;
+  }
+
+  input{
+    background-color: transparent;
+    border: none;
+    height: 100%;
+    font-size: 1.25rem;
+    width: 100%;
+    margin-left: 5px;
+  }
+
+  input:focus{
+    outline: none;
+  }
+
+  .searchIcon{
+    color: #413b5e;
+  }
+
+  .configOpen{
+    color: black;
+    display: flex;
+    position: absolute;
+    top: 100%; 
+    right: 0; 
+    height: auto; 
+    width: 160px;
+    background-color: white;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #ccc; 
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); 
+    z-index: 20000; /* Asegura que el menú esté por encima de otros elementos */
+  }
+
+  .cartOpen{
+    color: #f3f3f3;
+    display: flex;
+    position: absolute; 
+    top: 100%; 
+    right: 0; 
+    height: auto; 
+    width: 160px; 
+    background-color: white;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #ccc; 
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); 
+    z-index: 20000; 
+  }
+
+  .notifyOpen{
+    color: black;
+    display: flex;
+    position: absolute; 
+    top: 100%; 
+    right: 0; 
+    height: auto; 
+    width: 200px; 
+    background-color: white;
+    flex-direction: column;
+    border: 1px solid #ccc; 
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); 
+    z-index: 20000; 
+  }
+
+  .notifyButton {
+    position: relative;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px; 
+  }
+
+
+  .badge {
+    position: absolute;
+    top: 3px;
+    right: 58px;
+    background-color: red;
+    color: white;
+    font-size: 0.7rem;
+    font-weight: bold;
+    border-radius: 50%;
+    line-height: 1;
+    padding: 2px 6px;
+    min-width: 16px;
+    text-align: center;
+    pointer-events: none; 
+  }
+
+  .notifyItem {
+    list-style: none;
+    padding: 8px 12px;
+    border-bottom: 1px solid black;
+    cursor: pointer;
+  }
+
+  .notifyHeader {
+    display: flex;
+    align-items: left;
+    align-content: left;
+    font-size: 0.9rem;
+    color: black;
+  }
+
+  .notifyBody {
+    display: flex;
+    align-items: left;
+    align-content: left;
+    font-size: 0.85rem;
+    color: black;
+    margin-top: 2px;
+  }
+
+  .LogoutOpen{
+    color: black;
+    display: flex;
+    position: absolute; 
+    top: 100%; 
+    right: 0; 
+    height: auto; 
+    width: 160px; 
+    background-color: white;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #ccc; 
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); 
+    z-index: 20000; 
+  }
+
+  .LogoutOpen button{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+  }
+
+
+  .configOpen button{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+  }
+
+  .perfilImagen{
+    display: flex;
+    align-items: center;
+    width: 30px;  
+    height: 30px;
+    border-radius: 50%; /* Hace la imagen redonda */
+    object-fit: cover; /* Evita distorsión */
+    margin-right: 15px;
+    margin-top: -5px; 
+  }
+
+  
+  .subMenu {
+    position: absolute;
+    left: 75%;
+    top: 0;
+    background-color: var(--navOpen);
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 10px;
+    z-index: 20000;
+    max-height: 250px; 
+    min-width: 100%;
+  }
+
+  .searchResults {
+    position: absolute;
+    top: 50px;  
+    right: 0;
+    transform: translateX(-12px);
+    background-color: #fff;
+    border: 1px solid #ccc;
+    z-index: 20000;
+    padding: 10px;
+    max-height: 450px;
+    width: 443px;
+    max-width: 490px;
+    text-overflow: ellipsis;
+    overflow-x: hidden;
+    overflow-y: scroll;
+  }
+  
+  .resultsSection {
+    margin-bottom: 15px;
+    font-size: 18px;
+  }
+
+  .resultItem {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+  }
+
+  .lineaUsuario {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .resNombreUsuario{
+    flex: none;
+    margin-right: 4px;
+  }
+
+  /*.resUsuario {
+    flex: 1;          
+    min-width: 0;     
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #666666;
+  }*/
+
+  .resUsuario {
+    display: block;
+    margin-top: -20px;
+    margin-left: 55px; 
+    color: #666666;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+    
+  .resultItem2 {
+    display: flex;
+    align-items: center;
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+    gap: 10px;
+  }
+
+  .resultItem2 span{
+    flex: 1;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .resultItem2 svg{
+    width: 20px; 
+    height: 20px;
+  }
+  
+  .resultItem:last-child {
+    border-bottom: none;
+  }
+  
+  .resultImage {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+  }
+

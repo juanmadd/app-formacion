@@ -1,0 +1,79 @@
+.principal{
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    align-items: center;
+    gap: 15px;
+}
+
+.principal h1{
+  font-size: 2.5em;
+  color: var(--text-principal);
+  align-self: center;
+}
+
+
+.containerVentas{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+}
+
+
+.gridContainer{
+  width: 1300px; 
+  height: "auto";
+}
+
+
+.botonTabla{
+  margin-top: 10px;
+  padding: 8px 8px;
+  background-color: var(--botoAzul);
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.botonTabla:hover{
+  background-color: var(--botoAzulHover);
+}
+
+
+.valoracion {
+  display: flex;     
+  align-items: center;    
+  justify-content: center; 
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.valoracion span{
+  font-size: 1.2em;
+  color: #f67034;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+
+.valoracion svg{
+  color: #f67034;
+  font-size: 1.3em;
+  margin-right: 0 2px;
+}
+
+.noVentas{
+  color: var(--text-principal);
+  align-self: center;
+  max-width: auto;
+  height: 200px;
+}
+
+.modalVerResennas{
+  display: flex;
+  justify-content: center;
+}

@@ -1,0 +1,302 @@
+.principal{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    background: var(--bg-home);
+    padding-top: 60px;
+    padding-bottom: 60px;
+    align-items: center;
+    color: var(--text-principal);
+    
+}
+
+.contenidoConfig{
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.datos_perfil{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    padding: 20px 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.datos_perfil h1{
+  color: var(--text-principal);
+}
+
+.perfilImagen {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.perfilImagen img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent);
+}
+
+.perfilInfo {
+  display: grid;
+  grid-template-columns: max-content 1fr max-content 1fr;
+  row-gap: 10px;
+}
+
+.perfilInfo .label {
+  grid-column: span 1;
+  justify-self: end;
+  font-weight: 200;
+}
+
+.perfilInfo h5 {
+  font-size: 16px;
+  margin: 4px 0;
+  font-weight: 200;
+  display: contents;
+}
+
+.perfilInfo h5 strong{
+  grid-column: span 1;
+  justify-self: start;
+  font-weight: 600;
+}
+
+.detalleFormulario{
+    margin-bottom: 30px;
+}
+
+.detalleFormulario {
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.detalleFormulario summary {
+  background: var(--accent);
+  padding: 15px 20px;
+  cursor: pointer;
+  font-size: 18px;
+  list-style: none;
+}
+
+.detalleFormulario summary::-webkit-details-marker {
+  display: none;
+}
+
+.detalleFormulario[open] summary {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.detalleFormulario details > *:not(summary) {
+  padding: 20px 30px;
+}
+
+.detallesContrasenna {
+  margin-top: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.detallesContrasenna summary {
+  cursor: pointer;
+  font-size: 18px;
+  list-style: none;
+}
+
+.detallesContrasenna summary::-webkit-details-marker {
+  display: none;
+}
+
+.detallesContrasenna[open] summary {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  height: 100px;
+}
+
+.detallesContrasenna:not([open]) > *:not(summary) {
+  display: none;
+}
+
+.wrapperConfig {
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+    border: 2px solid var(--border-color);
+    color: var(--text-principal);;
+    border-radius: 10px;
+    padding: 30px 40px;
+    gap: 20px;
+}
+
+.wrapperConfig h1 {
+    font-size: 36px;
+    text-align: center;
+    color: var(--text-principal);
+}
+
+.wrapperConfig .input-boxC{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin-top: 30px;
+    padding-bottom: 25px;
+}
+
+.contenedorContrasenna{
+    margin-top: -80px;
+}
+
+.wrapperConfig .input-box-fileC{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 55px 0 0 0;
+}
+
+.wrapperConfig .input-tematicasC{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 55px 0;
+    margin-bottom: 55px;
+}
+
+.input-tematicasC label{
+    padding-right: 15px;
+}
+
+
+.wrapperConfig .input-radioC{
+    position: relative;
+    margin: 30px 0;
+}
+
+.input-boxC input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    outline: none;
+    border: 2px solid var(--border-color);
+    border-radius: 40px;
+    font-size: 16px;
+    color: var(--text-principal);
+    padding: 20px 45px 20px 20px;
+}
+
+.input-box-fileC input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    box-sizing: border-box;
+    outline: none;
+    font-size: 16px;
+    color: var(--text-principal);
+    padding: 0px 45px 0px 20px;
+}
+
+.input_label_fileC{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    padding: 15px 45px 20px 26px;
+    background: var(--botonHome);
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    font-size: 16px;
+    color: var(--textButtonHome);
+    font-weight: 700;
+}
+
+.input-box-fileC .icons{
+    position: absolute;
+    color: var(--textButtonHome);
+    right: 46px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+}
+
+.input-boxC input::placeholder{
+    color: var(--text-principal);
+}
+
+.input-boxC input[type="password"]::-ms-reveal {
+  filter: var(--icono-date);
+}
+
+.input-boxC .icon{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+}
+
+.wrapperConfig button{
+    width: 100%;
+    height: 45px;
+    background: var(--botonHome);
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    font-size: 16px;
+    color: var(--textButtonHome);
+    font-weight: 700;
+    margin-top: 25px;
+}
+
+.wrapperConfig button:hover{
+    background-color: var(--botonHover);
+}
+
+.botonEliminar{
+    display: flex;
+    width: 100%;
+    align-items: left;
+    align-content: left;
+}
+
+.botonEliminar button{
+    margin-top: 1rem;
+    padding: 0.5rem 1.5rem;
+    background-color: red;
+    border: none;
+    width: 250px;
+    border-radius: 4px;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.botonEliminar button:hover {
+  background-color: darkred;
+}
+
+.msgID {
+    display: block;
+    margin-top: 5px;
+    font-size: 14px;     
+    line-height: 1.2;     
+    color: #ff6666;       
+}
+
+

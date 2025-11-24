@@ -1,0 +1,87 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--card-color);
+  padding: 2rem 0 0 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  width: 250px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  height: 325px;
+  z-index: 1;
+
+  img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-bottom: 1px solid #ccc;
+  }
+
+.data {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+
+
+    p {
+      margin: 0;
+      font-weight: bold;
+      color: black;
+      display: -webkit-box; 
+      -webkit-line-clamp: 2; 
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-overflow: ellipsis; 
+    }
+   
+    .tematicas {
+      color: #666;
+      font-size: 0.9rem;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis; 
+    }
+      
+
+    .tematicas span {
+      display: inline-block;
+      padding: 0.3rem 0rem;
+      text-transform: capitalize;
+      min-width: 1px;
+      max-width: 80%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      text-align: left;
+    }
+    
+    .infoInferior{
+      position: absolute;
+      bottom: 5%;
+      text-align: left;
+      width: 80%;
+    }
+
+    @media (max-width:  350px) {
+      .types {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  }
+}
+
+
+.card:hover {
+transition-duration: 0.3s;
+transform: scale(1.1);
+}
+
+.card:hover .infoInferior {
+  width: 110%; 
+}
+

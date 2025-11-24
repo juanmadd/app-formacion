@@ -1,0 +1,84 @@
+.olvidoContForm{
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-home);
+    padding-top: 80px;
+    padding-bottom: 80px;
+    align-items: center;
+}
+
+.olvidoContWrapper {
+    width: 420px;
+    background: transparent;
+    border: 2px solid var(--border-color);
+    color: var(--text-principal);
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+.olvidoContWrapper h2 {
+    /*font-size: 36px;*/
+    text-align: center;
+}
+
+
+.olvidoContWrapper .input-boxOC{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 15px 0;
+}
+
+.input-boxOC input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    outline: none;
+    border: 2px solid var(--border-color);
+    border-radius: 40px;
+    font-size: 16px;
+    color: var(--text-principal);
+    padding: 20px 45px 20px 20px;
+}
+
+.olvidoContWrapper input[type="password"]::-ms-reveal {
+  filter: var(--icono-date);
+}
+
+.input-boxOC input::placeholder{
+    color: var(--text-principal);
+}
+
+.olvidoContWrapper input{
+    width: 100%;
+    height: '50px';
+    background: transparent;
+    outline: none;
+    border: 2px solid var(--border-color);
+    border-radius: 40px;
+    font-size: 16px;
+    color: var(--text-principal);
+    padding: 20px 45px 20px 20px;
+}
+
+.olvidoContWrapper input::placeholder{
+    color: var(--text-principal);
+}
+
+.olvidoContWrapper button{
+    width: 100%;
+    height: 45px;
+    background: var(--botonHome);
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    font-size: 16px;
+    color: var(--textButtonHome);
+    font-weight: 700;
+}
+
+.olvidoContWrapper button:hover{
+    background-color: var(--botonHover);
+}

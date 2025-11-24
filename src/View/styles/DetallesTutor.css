@@ -1,0 +1,168 @@
+
+.principal{
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    overflow-x: hidden;
+    background-color: var(--bg-home);
+}
+
+.infoTutor {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    color: var(--text-principal);
+    width: 100%;
+  }
+  
+  .infoPrincipal {
+    align-items: stretch;
+    display: flex;
+    gap: 1rem;
+  }
+
+  .imagenValoracion{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    gap: 1rem;
+    margin-left: 200px;
+    margin-right: 150px
+  }
+
+  .imagenValoracion img {
+    width: 270px;
+    height: 300px;
+    border-radius: 8px;
+  }
+
+
+  .valoracionContacto{
+    width: 100%;
+    margin-left: 15px;
+  }
+
+  .imagenValoracion .valoracionContacto button {
+    margin-top: 1rem;
+    padding: 0.5rem 1.5rem;
+    background-color: var(--botonAzul);
+    border: none;
+    width: 270px;
+    border-radius: 4px;
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .imagenValoracion .valoracionContacto button:hover {
+    background-color: var(--botonAzulHover);
+  }
+
+  .infoDerecha {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .valoracionContacto h3 {
+    margin: 0;
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .valoracionContacto h2{
+    margin: 0;
+    font-weight: normal;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: var(--text-principal);
+  }
+  
+  .valoracionContacto h4 {
+    margin: 0.5rem 0 0.25rem;
+    font-weight: 600;
+    color: var(--text-principal);
+  }
+  
+  
+  .descripcionNombre {
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    gap: 0.5rem; 
+    color: var(--text-principal);
+  }
+  
+  .descripcionNombre h4 {
+    margin: 0.5rem 0 0.25rem;
+    font-weight: 600;
+  }
+
+  .detalleItem{
+    margin-bottom: 1rem;
+  }
+
+  .label{
+    margin-right: 0.5rem;
+  }
+  .label, .value{
+    display: inline;
+    vertical-align: middle;
+  }
+  
+  /* Sección de contenido del tutor */
+  .mostrarContenido {
+    margin-bottom: 2rem;
+    width: 100%;
+  }
+  
+  .mostrarContenido h2 {
+      margin-bottom: 1rem;
+      /*font-size: 1.4rem;*/
+      color: var(--text-principal);;
+  }
+
+  .contenedorContenido{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+  }
+  
+  /* Sección de tutores relacionado */
+  .tutoresRelacionado {
+    margin-bottom: 2rem;
+    width: 100%;
+  }
+  
+  .tutoresRelacionado h2 {
+      margin-bottom: 1rem;
+      /*font-size: 1.4rem;*/
+      color: var(--text-principal);;
+  }
+  
+  /* Ajustes para el contenedor del swiper */
+  .swiperWrapper {
+    width: 100%;
+    display: flex;
+    justify-content: left;
+  }
+  
+  .swiperContainer {
+    width: 100%;
+    position: relative;
+    margin-left: 0;
+  }
+
+  .swiper-slide{
+    margin-left: 0;
+  }
+
+  /* Paginación del Swiper */
+  .pagination {
+    margin-top: 1rem;
+    text-align: center;
+  }

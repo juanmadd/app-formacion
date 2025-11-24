@@ -1,0 +1,84 @@
+.card { 
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    background-color: rgb(231, 231, 231);
+    width: 93vw;
+    height: auto;
+    color: black;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .3);  
+    padding: 20px 20px 40px;
+    border-radius: 10px;
+    margin-left: 15px;
+    gap: 300px;
+    z-index: 9000;
+
+  
+      .cabecera {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: 20%;
+      }
+  
+  
+      .image img {
+          width: 60px;
+          height: 60px;
+          border-radius: 50%;
+          object-fit: cover;
+      }
+
+      .nombreFecha {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .nombreFecha p {
+        margin: 0;
+        font-weight: bold;
+        white-space: nowrap;
+      }
+
+      .fechaResenna{
+        p{
+            margin: 0;
+            color: #777;
+            font-size: 0.9em;
+            white-space: nowrap;
+        }
+      }
+
+      .descripcionTitulo{
+        display: flex;
+        flex-direction: column;
+        justify-content: left;
+        align-items: left;
+        width: 80%;
+      }
+       
+      .descripcion{
+          margin: 0;
+          color: #666;
+          flex-wrap: wrap;  
+          white-space: normal;
+          overflow-wrap: break-word;   
+      }
+    
+      .valoracion {
+          display: flex;     
+          align-items: left;    
+          margin-top: 5px;
+          margin-bottom: 5px;
+        }
+  
+       
+      .valoracion svg{
+          color: #f67034;
+          font-size: 1.3em;
+          margin-right: 2px;
+      }
+  
+  }
+
+  
